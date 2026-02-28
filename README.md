@@ -29,7 +29,7 @@ Android App → Web Service PHP → MySQL Database
 
 
 ### Interface Android – Ajout d’un étudiant
-<img width="1225" height="691" alt="4" src="https://github.com/user-attachments/assets/e084e8ad-c023-4b25-857f-75e009cace5a" />
+<img width="347" height="600" alt="3" src="https://github.com/user-attachments/assets/3e0e5373-1abc-4b21-b8f1-8cf163a04066" />
 
 ### 🗄 Base de données
 <img width="1225" height="691" alt="4" src="https://github.com/user-attachments/assets/95841c2f-2538-4634-90ba-e394ffc284eb" />
